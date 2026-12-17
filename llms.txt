@@ -5,6 +5,7 @@
 DenverSEO.io is run from Denver, Colorado and works with businesses worldwide. Phone: 1-800-481-8638. It never guarantees rankings.
 
 ## Services
+- [Denver SEO consultant](https://denverseo.io/denver-seo-consultant/): One senior technical SEO engineer for audits, fixes, migrations and advice. Fixed quotes after a free call, month to month, no agency layers.
 - [Denver SEO pricing](https://denverseo.io/denver-seo-pricing/): What SEO costs in Denver in 2026: $500 to $5,000 a month by situation, the hours behind each range, how to check a quote, month-to-month terms.
 - [How to choose a Denver SEO company](https://denverseo.io/how-to-choose-a-denver-seo-company/): Twelve checks to run on any agency's own website before a sales call: speed, schema, AI crawler access, reviews, pricing, contract terms.
 - [Denver SEO, engineered from the code up](https://denverseo.io/): Denver SEO built at the code level: technical SEO, AI search optimization, schema and fast custom development that Google and AI engines can read. Call 1-800-481-8638.
@@ -12,7 +13,7 @@ DenverSEO.io is run from Denver, Colorado and works with businesses worldwide. P
 - [Agent-ready website](https://denverseo.io/agent-ready-website/): Websites AI agents can read, fill and act on: what Chrome's Agentic Browsing audit checks, what we build and verify, when WebMCP earns its place.
 - [Technical SEO services for sites Google can actually read](https://denverseo.io/technical-seo-services/): Technical SEO services that fix crawling, rendering, indexing, speed and schema at the code level. Engineered in Denver for businesses worldwide. Call 1-800-481-8638.
 - [An SEO web developer writes code search engines trust](https://denverseo.io/seo-web-development/): SEO web development: developers who code sites for search from the first commit. Schema, speed, clean HTML and conversion paths built in. Call 1-800-481-8638.
-- [An SEO technical audit that finds what dashboards miss](https://denverseo.io/denver-seo-audit/): A technical SEO audit that inspects crawling, rendering, indexing, speed, schema and AI readability, with prioritized fixes. Engineered in Denver. Call 1-800-481-8638.
+- [Denver SEO audit](https://denverseo.io/denver-seo-audit/): Free first review by an engineer: crawling, indexing, speed, schema, local and AI visibility, returned as a ranked fix list within 48 business hours. Full technical audits are quoted at a fixed price. Call 1-800-481-8638.
 - [A web development company that codes for search](https://denverseo.io/web-development-company/): A web development company that hand-codes fast, secure sites with SEO, schema and conversion built in. Headquartered in Denver, building worldwide.
 - [Web development in Denver](https://denverseo.io/web-development-denver/): Web development in Denver: custom-coded, fast, SEO-ready websites from a Denver-headquartered team. Lead gen sites, tools, 3D and chatbots. Call 1-800-481-8638.
 - [Website maintenance services](https://denverseo.io/website-maintenance/): Website maintenance services that keep your site secure, fast, indexed and converting: updates, backups, monitoring, form tests and SEO health checks.
@@ -53,6 +54,9 @@ DenverSEO.io is run from Denver, Colorado and works with businesses worldwide. P
 - [How to measure whether ChatGPT, Perplexity and AI Overviews cite your site](https://denverseo.io/blog/measure-ai-citations/): A reproducible way to measure AI citations: GA4 channel rules, server-log bot hits, a prompt panel, and Google's new Search Console AI report.
 - [Self-hosted video SEO: getting MP4s indexed without YouTube](https://denverseo.io/blog/self-hosted-video-seo/): How to get self-hosted MP4s indexed: watch pages, VideoObject with contentUrl, video sitemaps, poster and preload settings, and CDN rules.
 - [Agent-ready forms: let AI agents fill out your forms](https://denverseo.io/blog/agent-ready-forms/)
+- [Discovered, currently not indexed: why Google has not crawled it yet](https://denverseo.io/blog/discovered-currently-not-indexed/): What the Search Console status means, the five causes we see on service-business sites, a seven-step fix and when to wait instead of act.
+- [How to fix Largest Contentful Paint (LCP)](https://denverseo.io/blog/fix-largest-contentful-paint/): Find the LCP element, split it into its four sub-parts, and fix each one with code: fetchpriority, preload, image formats, caching and fonts.
+- [How to read the Search Console Performance report (for local businesses)](https://denverseo.io/blog/search-console-performance-report-local-business/): What clicks, impressions, CTR and position really mean, a 10-minute monthly check, and why map-pack calls never show up there.
 - [Noindex vs robots.txt: block the crawl or block the index](https://denverseo.io/blog/noindex-vs-robots-txt/): Robots.txt controls crawling, noindex controls indexing. Why combining them backfires, X-Robots-Tag for PDFs and staging, and curl tests that prove it.
 - [How to set up 301 redirects, then prove they work](https://denverseo.io/blog/how-to-set-up-301-redirects/): 301 redirect syntax for Apache, Nginx, Netlify, Vercel, Cloudflare and static hosts, how to find and flatten redirect chains, and how long to keep redirects.
 - [Log file analysis for SEO: what your server knows that Search Console does not](https://denverseo.io/blog/log-file-analysis-seo/): How to read server logs for SEO: verify real Googlebot, find wasted crawls, spot errors bots hit that users never see, and act on what you find.
@@ -65,7 +69,7 @@ DenverSEO.io is run from Denver, Colorado and works with businesses worldwide. P
 ## AI engines
 - [ChatGPT search optimization](https://denverseo.io/chatgpt-search-optimization/): ChatGPT search optimization: how ChatGPT finds, reads and cites businesses, and the technical and content work that makes yours the one it recommends.
 - [Perplexity SEO](https://denverseo.io/perplexity-seo/): Perplexity SEO: how Perplexity picks and numbers its sources, and the engineering and content work that earns your business a citation.
-- [Gemini SEO](https://denverseo.io/gemini-seo/): Gemini SEO: how Google Gemini blends classic search signals with generative answers, and how to engineer a site that wins in both.
+- [Gemini SEO](https://denverseo.io/gemini-seo/): What Google's own documentation says about how its AI features pick sources, what it does not say about the Gemini app, and eight steps to take.
 - [Claude SEO](https://denverseo.io/claude-seo/): Claude SEO: how Claude researches and compares vendors, why specific, well-documented pages win, and how to get cited in Claude answers.
 - [Grok SEO](https://denverseo.io/grok-seo/): Grok SEO: how Grok blends live X posts with web results, and how businesses earn mentions when timing and conversation matter.
 - [Manus SEO and agentic search](https://denverseo.io/manus-seo/): Manus SEO and agentic search: how AI agents research, compare and act for users, and how to make your site the one they select and book.
@@ -89,7 +93,7 @@ DenverSEO.io is run from Denver, Colorado and works with businesses worldwide. P
 - [Shopify SEO Services](https://denverseo.io/shopify-seo/)
 - [WordPress SEO Services](https://denverseo.io/wordpress-seo/)
 - [Website Migration SEO Checklist (2026): Before, During, After](https://denverseo.io/blog/website-migration-seo-checklist/)
-- [Technical SEO Audit Checklist: 40 Checks in 7 Areas](https://denverseo.io/blog/technical-seo-audit-checklist/)
+- [Technical SEO audit checklist: 41 checks in 7 areas](https://denverseo.io/blog/technical-seo-audit-checklist/): Each check has a free tool, a pass mark and a fix, sorted into fix first, next and later. Tick off and print.
 - [Interaction to Next Paint (INP): What It Is and How to Fix It](https://denverseo.io/blog/interaction-to-next-paint/)
 - [Wix to WordPress Migration: How to Move Without Losing SEO](https://denverseo.io/blog/wix-to-wordpress-migration/)
 - [Can AI Agents Read Your Website? A Plain-English Test](https://denverseo.io/blog/can-ai-agents-read-your-website/)
