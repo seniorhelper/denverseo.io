@@ -71,7 +71,7 @@ DenverSEO.io is run from Denver, Colorado and works with businesses worldwide. P
 - [Perplexity SEO](https://denverseo.io/perplexity-seo/): Perplexity SEO: how Perplexity picks and numbers its sources, and the engineering and content work that earns your business a citation.
 - [Gemini SEO](https://denverseo.io/gemini-seo/): What Google's own documentation says about how its AI features pick sources, what it does not say about the Gemini app, and eight steps to take.
 - [Claude SEO](https://denverseo.io/claude-seo/): Claude SEO: how Claude researches and compares vendors, why specific, well-documented pages win, and how to get cited in Claude answers.
-- [Grok SEO](https://denverseo.io/grok-seo/): Grok SEO: how Grok blends live X posts with web results, and how businesses earn mentions when timing and conversation matter.
+- [Grok SEO](https://denverseo.io/grok-seo/): Grok SEO explained from xAI's own documentation: how Grok searches the web and X, what it cites, what nobody can promise, and the steps worth doing.
 - [Manus SEO and agentic search](https://denverseo.io/manus-seo/): Manus SEO and agentic search: how AI agents research, compare and act for users, and how to make your site the one they select and book.
 - [Google AI Overviews SEO](https://denverseo.io/google-ai-overviews-seo/): Google AI Overviews SEO: how pages get cited in the AI Overview box at the top of Google, and the technical and content work that improves your odds.
 - [Using AI for SEO: faster hands, human judgment](https://denverseo.io/denver-ai-seo/): Using AI for SEO without getting burned: where AI speeds up research, auditing and coding, where humans must decide, and what Google says about AI content.

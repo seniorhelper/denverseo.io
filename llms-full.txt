@@ -317,31 +317,25 @@ Anthropic has aggressively positioned Claude for enterprise, regulated industrie
 ## Grok SEO
 URL: https://denverseo.io/grok-seo/
 
-Grok SEO is optimizing a business to be referenced in answers from xAI's Grok, which draws on real-time posts from X as well as web sources. It rewards an active, credible presence on X, timely content and consistent facts on the business website.
+Grok SEO is the work of making a business easy for xAI's Grok to find and cite. Grok has a web search tool and an X search tool, and it returns links to its sources. xAI has not published how Grok ranks those sources, so nobody can promise a mention. Rewritten December 20, 2026 from xAI's developer documentation.
 
-### What is Grok SEO Denver?
-Grok SEO Denver is the engineering work that places a Denver business inside Grok AI answers across the only AI engine with live X firehose access. Specifically, Grok pulls real-time X posts, verified account content, and trending signals into citations. Therefore, businesses where news cycles, market moves, or trending moments drive revenue gain unique visibility through Grok that no other AI engine can offer.
+### What is Grok SEO?
+Grok SEO is making a business easy for xAI’s Grok to find and cite. xAI’s documentation says Grok has a web search tool and an X search tool and returns links to its sources. xAI has not published how it ranks those sources.
 
-### How does Grok differ from ChatGPT, Claude, Perplexity, and Gemini?
-Grok is the only AI engine with direct live X firehose access. Specifically, when you query Grok about anything time-sensitive, it pulls real-time X posts before generating an answer. Furthermore, Grok deprioritizes older content faster than any other engine. As a result, Grok rewards X profile authority, content velocity, and news cycle responsiveness in ways no other engine does.
+### Do people need a paid plan to use Grok?
+No. xAI’s October 2026 plan announcement lists a Free plan at $0 with daily, limited access to Grok, and a Plus plan at $8 a month with more usage.
 
-### What is the live X firehose and why does it matter for SEO?
-The X firehose is the real-time stream of all public X posts. Specifically, Grok consults this stream live when generating responses to time-sensitive queries. Therefore, businesses with active, authoritative X presence become live citation sources. As a result, X profile work has become real SEO infrastructure for Grok, not just social media activity.
+### Does Grok cite X posts or web pages?
+Both are possible. The documentation lists Web Search and X Search as separate built-in tools, and says the model decides which to call for each question.
 
-### What is recency decay on Grok?
-Recency decay is how fast Grok deprioritizes older content. Specifically, Grok content older than roughly seven days loses citation weight rapidly, and content older than 30 days rarely surfaces unless it is foundational reference material. Therefore, Grok rewards continuous publishing velocity in ways that punish set-it-and-forget-it content strategies. Compare to ChatGPT effective windows of 18 months or Claude windows of 12 months.
+### Do I need an X account to show up in Grok?
+Not to be found through web search, which reads websites. An X profile and posts matter only for the X search side. If your customers do not use X, put the effort into your website and Google Business Profile first.
 
-### Why does Grok have a premium audience?
-Accessing Grok requires X Premium subscription starting at 8 dollars per month. Specifically, this filters the audience toward tech professionals, crypto traders, financial services users, news junkies, and creator economy operators. As a result, revenue per Grok citation often exceeds revenue per citation on broader audience engines, particularly for finance, crypto, news, and tech verticals.
+### Can anyone guarantee a mention in Grok?
+No. The model chooses its own searches, and xAI publishes no ranking rules. Be careful with anyone who quotes citation percentages or time windows for Grok; we could not find a source for any of them in xAI’s documentation.
 
-### Do I need X Premium to be cited in Grok?
-You do not need X Premium to be cited in Grok. Specifically, your content appears in citations based on X firehose visibility, not your subscription tier. However, X Premium with verification significantly increases the citation weight your account receives. Therefore, businesses serious about Grok visibility typically invest in verified executive accounts as a SEO signal.
-
-### How important is X profile authority for Grok citations?
-Critical. Specifically, your X profile is now a primary AI search asset for Grok visibility. Furthermore, profile completeness, verification status, posting cadence, topical consistency, and engagement velocity all factor into citation likelihood. Therefore, treating X as a SEO infrastructure investment rather than a social channel is the strategic shift that wins Grok visibility.
-
-### What is news cycle response capability?
-News cycle response capability is the operational infrastructure to publish high-quality commentary within hours of major industry news. Specifically, the first two-hour window after breaking news is the highest-leverage Grok citation opportunity for related queries. Therefore, businesses with prepared response frameworks and authorized publishing capability dominate this window. Furthermore, businesses without it miss citation share that informed competitors capture routinely.
+### How do I measure Grok visibility?
+Ask Grok the questions your customers ask, once a month, and record which sources it links. Then look in your analytics for visits referred by grok.com and x.com. Small numbers are normal for a local business.
 
 ## Manus SEO and agentic search
 URL: https://denverseo.io/manus-seo/
